@@ -11,20 +11,29 @@ Målet är att följa samma struktur som i `Clean Architecture-ish` för tydlig 
 **Referenser:** `Application`
 
 **Innehåll (exempel):**
-- `Controllers/`
+- `Endpoints/`
+  - `AuthEndpoints.cs`
+  - `DashboardEndpoints.cs`
+  - `FriendsEndpoints.cs`
+  - `WidgetsEndpoints.cs`
+
 - `Program.cs`
 - `appsettings*.json`
 
 ---
 
 ### `<Project>.Application`
-**Ansvar:** Use cases, business-flöden, services, handlers, validation.  
+**Ansvar:** Use cases / business-flöden (login, spara dashboard, lägga till vän, hämta väder, hämta trafik, skicka puff).
 **Referenser:** `Domain` (men inte `Infrastructure`)
 
 **Innehåll (exempel):**
-- `Features/` (t.ex. `Metar/Decode/`, `Metar/Fetch/`)
-- `Interfaces/` (t.ex. `IMetarProvider`, `IClock`)
-- `DTOs/`
+- `Commands/`
+  - `Auth/`
+    - `RegisterUser/`
+- `Queries/`
+  - `Auth/`
+    - `GetMe/`
+- `Interfaces/`
 - `Validation/`
 
 ---
@@ -34,16 +43,29 @@ Målet är att följa samma struktur som i `Clean Architecture-ish` för tydlig 
 **Referenser:** inga andra projekt
 
 **Innehåll (exempel):**
-- `Entities/` (t.ex. `MetarReport`)
-- `ValueObjects/` (t.ex. `IcaoCode`, `Wind`, `Visibility`)
-- `Enums/`
+- `Users/` 
+  - `User.cs`
+  - `Email.cs`
+- `Dashboards/`
+  - `Dashboard.cs`
+  - `DashboardConfig.cs`
+  - `WidgetConfig.cs`
+- `Social/`
+  - `Friendship.cs`
+  - `Ping.cs`
+
 - `Exceptions/` eller `Errors/`
 
 ---
 
 ### `<Project>.Infrastructure`
-**Ansvar:** Implementationer av externa beroenden (HTTP-klienter, API:er, persistence).  
+**Ansvar:** Implementationer av externa beroenden (HTTP-klienter, API:er, Databas/persistence).  
 **Referenser:** `Application`, `Domain`
+
+**Innehåll (exempel):**
+- `Migrations/` 
+- `Repositories/`
+- `DbContext`
 
 ---
 
