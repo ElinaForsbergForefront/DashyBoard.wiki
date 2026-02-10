@@ -38,8 +38,7 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
 
 - **Vite**  
   Modern dev-server/build för React.
-- **Orval (React Query / TanStack)**  
-  Generera klient från OpenAPI + caching/state för serverdata.
+- **RTK Query**  
 - **MUI**  
   UI-komponentbibliotek för snabb och konsekvent design.
 - **ESLint + Prettier**  
