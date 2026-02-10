@@ -1,0 +1,62 @@
+# Projektbeslut – Sammanfattning
+
+Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och arbetssätt för DashyBoard-projektet.
+
+---
+
+## Verktyg
+
+- **Backend:** Visual Studio 2026  
+- **Frontend:** Visual Studio Code (eller valfri IDE)  
+- **Design:** Figma  
+- **Miljö:** Docker (köra frontend + backend lokalt på samma sätt som i CI)  
+- **Diagram & modeller:** Diagrams.io, mermaid  
+- **Scrum/Kanban:** ZenHub  
+
+---
+
+## Backend – Teknikval
+
+- **Entity Framework**  
+  ORM för persistence och migrations (placeras i Infrastructure-lagret).
+- **SQLite**  
+  Lokal databas för enkel setup och snabb utveckling.
+- **MediatR**  
+  För CQRS/handlers och tydlig separering av use cases.
+- **SignalR**  
+  Realtidsfunktionalitet (t.ex. puffar/hälsningar, live-uppdateringar).
+- **CQRS**  
+  Commands/Queries i Application-lagret.
+- **Auth0**  
+  Autentisering/authorization (konfigureras i API-lagret).
+- **Val av CI/CD-lösning** 
+  GitHub Actions
+
+---
+
+## Frontend – Teknikval
+
+- **Vite**  
+  Modern dev-server/build för React.
+- **Orval (React Query / TanStack)**  
+  Generera klient från OpenAPI + caching/state för serverdata.
+- **MUI**  
+  UI-komponentbibliotek för snabb och konsekvent design.
+- **ESLint + Prettier**  
+  Enhetlig kodstil och automatiska formatteringsregler.
+
+---
+
+## Arbetssätt
+
+- **Test-first som standard**  
+  Vi skriver tester innan implementation (Domain/Application i första hand).
+- **Arbete utgår från user stories (korta)**  
+  Varje user story/kort ska innehålla:
+  - **Kravställning** (vad ska lösas och varför)
+  - **Lösningsförslag** (hur vi tänker bygga det)
+  - **Tidsestimat** (grovt, för planering)
+- **Veckovis diskussion/refinement vid behov**  
+  Vi tar upp oklarheter och bryter ner stories.
+- **Sprint review efter varje demo**  
+  Kort avstämning + vad som blir nästa steg.
