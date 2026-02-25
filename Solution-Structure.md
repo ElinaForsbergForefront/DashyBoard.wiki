@@ -25,6 +25,9 @@ Målet är att följa samma struktur som i `Clean Architecture-ish` för tydlig 
 ### `<Project>.Application`
 **Ansvar:** Use cases / business-flöden (login, spara dashboard, lägga till vän, hämta väder, hämta trafik, skicka puff).
 **Referenser:** `Domain` (men inte `Infrastructure`)
+- **Query** → läser data (GET)
+- **Command** → ändrar data (POST / PUT / DELETE)
+
 
 **Innehåll (exempel):**
 - `Commands/`
@@ -35,6 +38,7 @@ Målet är att följa samma struktur som i `Clean Architecture-ish` för tydlig 
     - `GetMe/`
 - `Interfaces/`
 - `Validation/`
+
 
 ---
 
