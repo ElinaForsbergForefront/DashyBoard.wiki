@@ -41,7 +41,8 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
   Frontendutveckling med typkontroll för ökad kodkvalitet
 - **Vite**  
   Modern dev-server/build för React.
-- **RTK Query**
+- **RTK Query**  
+  Effektiv datahämtning, cachehantering och API-integration.
 - **SignalR**  
   Realtidsfunktionalitet (t.ex. puffar/hälsningar, live-uppdateringar).
 - **Tailwind CSS**  
