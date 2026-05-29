@@ -31,8 +31,8 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
   Commands/Queries i Application-lagret.
 - **Auth0**  
   Autentisering/authorization (konfigureras i API-lagret).
-- **Val av CI/CD-lösning** 
-  GitHub Actions
+- **GitHub Actions**  
+  CI/CD för byggnation, tester och deployment.
 
 ---
 
