@@ -21,7 +21,7 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
   ORM för persistence och migrations (placeras i Infrastructure-lagret).
 - **Supabase (PostgreSQL)**  
   Relationsdatabas för användardata, påminnelser och sociala funktioner.
-- **MongoDB**
+- **MongoDB**  
   Dokumentdatabas för dashboard-konfigurationer och widgetdata.
 - **MediatR**  
   För CQRS/handlers och tydlig separering av use cases.
