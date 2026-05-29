@@ -19,8 +19,10 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
 
 - **Entity Framework**  
   ORM för persistence och migrations (placeras i Infrastructure-lagret).
-- **SQLite**  
-  Lokal databas för enkel setup och snabb utveckling.
+- **Supabase (PostgreSQL)**  
+  Relationsdatabas för användardata, påminnelser och sociala funktioner.
+- **MongoDB**
+  Dokumentdatabas för dashboard-konfigurationer och widgetdata.
 - **MediatR**  
   För CQRS/handlers och tydlig separering av use cases.
 - **SignalR**  
