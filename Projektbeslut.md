@@ -11,7 +11,7 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
 - **Design:** Figma  
 - **Miljö:** Docker (köra frontend + backend lokalt på samma sätt som i CI)  
 - **Diagram & modeller:** Diagrams.io, mermaid  
-- **Scrum/Kanban:** ZenHub  
+- **Scrum/Kanban:** Github projects  
 
 ---
 
