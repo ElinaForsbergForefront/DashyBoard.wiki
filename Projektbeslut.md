@@ -37,11 +37,12 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
 ---
 
 ## Frontend – Teknikval
-
+- **React + TypeScript**  
+  Frontendutveckling med typkontroll för ökad kodkvalitet
 - **Vite**  
   Modern dev-server/build för React.
 - **RTK Query**  
-- **MUI**  
+- **Tailwind CSS**  
   UI-komponentbibliotek för snabb och konsekvent design.
 - **ESLint + Prettier**  
   Enhetlig kodstil och automatiska formatteringsregler.
