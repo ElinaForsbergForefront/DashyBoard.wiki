@@ -48,6 +48,8 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
   UI-komponentbibliotek för snabb och konsekvent design.
 - **ESLint + Prettier**  
   Enhetlig kodstil och automatiska formatteringsregler.
+- **Auth0**  
+  Säker inloggning och autentisering.
 
 ---
 
