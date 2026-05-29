@@ -46,7 +46,7 @@ Detta dokument sammanfattar våra gemensamma beslut kring verktyg, teknikval och
 - **SignalR**  
   Realtidsfunktionalitet (t.ex. puffar/hälsningar, live-uppdateringar).
 - **Tailwind CSS**  
-  UI-komponentbibliotek för snabb och konsekvent design.
+  CSS-ramverk för snabb och flexibel UI-utveckling.
 - **ESLint + Prettier**  
   Enhetlig kodstil och automatiska formatteringsregler.
 - **Auth0**  
